@@ -1,0 +1,8 @@
+C:\Users\Ucenik\source\repos\ispit3\ispit3\bin\Debug\ispit3.exe.config
+C:\Users\Ucenik\source\repos\ispit3\ispit3\bin\Debug\ispit3.exe
+C:\Users\Ucenik\source\repos\ispit3\ispit3\bin\Debug\ispit3.pdb
+C:\Users\Ucenik\source\repos\ispit3\ispit3\obj\Debug\ispit3.csproj.AssemblyReference.cache
+C:\Users\Ucenik\source\repos\ispit3\ispit3\obj\Debug\ispit3.csproj.CoreCompileInputs.cache
+C:\Users\Ucenik\source\repos\ispit3\ispit3\obj\Debug\ispit3.exe
+C:\Users\Ucenik\source\repos\ispit3\ispit3\obj\Debug\ispit3.pdb
+C:\Users\Ucenik\source\repos\ispit3\ispit3\obj\Debug\ispit3.exe.config
